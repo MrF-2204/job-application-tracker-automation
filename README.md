@@ -14,7 +14,7 @@ An automated job application tracker built with **Google Sheets** and **Google A
 * Gmail API (`GmailApp`)
 
 ## Preview
-![Dashboard Preview](dashboard-preview.png)
+![Dashboard Preview](dashboard-preview.jpeg)
 
 ## How to Set Up
 1. Create a Google Sheet with a main tab named **`Job Tracker`** (columns `B:G` for Company, Position, Platform, Location / Notes, Date, Status, starting at row 16).
